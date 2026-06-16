@@ -6,7 +6,7 @@ tags:
 
 This is my **public brain** — a place to think out loud, connect ideas, and let half-finished thoughts grow over time. It's not a blog and it's not a wiki. Notes here are small, linked, and always a little unfinished. That's the point.
 
-> [!tip] New here? Start with [[how-this-brain-works]].
+> [!tip] New here? Start with [[how-this-brain-works]], or read a bit [[about]] me.
 
 ## The map
 

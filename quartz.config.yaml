@@ -21,25 +21,25 @@ configuration:
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#b8b8b8"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#fff23688"
+        light: "#f4f7fb"
+        lightgray: "#dde5ee"
+        gray: "#a3b1c2"
+        darkgray: "#2e3b47"
+        dark: "#0d1b2a"
+        secondary: "#0077b6"
+        tertiary: "#0096c7"
+        highlight: rgba(0, 150, 199, 0.1)
+        textHighlight: "#00b4d855"
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#646464"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#b3aa0288"
+        light: "#0d1117"
+        lightgray: "#21262d"
+        gray: "#3d444d"
+        darkgray: "#c9d1d9"
+        dark: "#f0f6fc"
+        secondary: "#4cc9f0"
+        tertiary: "#48cae4"
+        highlight: rgba(76, 201, 240, 0.15)
+        textHighlight: "#4cc9f055"
 plugins:
   - source: github:quartz-community/created-modified-date
     enabled: true
