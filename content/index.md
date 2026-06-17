@@ -10,20 +10,17 @@ This is my **public brain** — a place to think out loud, connect ideas, and le
 
 ## The map
 
-The brain is organised into a few growing regions. Each one has a hub note that links out to the rest.
+The brain is organised into numbered regions, `00` → `08`. Each is a hub that links out to the rest.
 
-- 🧠 [[meta]] — what this thing is and how I keep it. Digital gardening, the [[zettelkasten]] method, [[writing-good-notes]].
-- 📚 [[learning]] — how to actually learn and remember things. [[spaced-repetition]], [[active-recall]], the [[feynman-technique]].
-- 🤖 [[ai]] — large language models and the tools I build with them. [[claude]], [[anthropic]], [[prompt-engineering]], [[ai-agents]].
-- 🎓 [[ib]] — the IB Diploma, the core, and the big assessments. [[the-extended-essay]], [[the-internal-assessment]], [[theory-of-knowledge]].
-- 📈 [[business]] — frameworks from Business Management. [[ansoff-matrix]], [[swot-analysis]], [[force-field-analysis]], [[business-growth]].
-- 🧬 [[biology]] — life from cells up. [[cell-theory]], [[dna-and-genetics]], [[enzymes]], [[natural-selection]].
-- 🧠 [[psychology]] — mind and behaviour. [[biological-approach]], [[cognitive-approach]], [[sociocultural-approach]], [[research-methods]].
-- ➗ [[math]] — patterns, change, uncertainty. [[functions]], [[calculus]], [[trigonometry]], [[probability-and-statistics]].
-- 📖 [[english]] — reading and writing about literature. [[close-reading]], [[literary-devices]], [[the-comparative-essay]].
-- 🗣️ [[languages]] — learning a second language. [[comprehensible-input]], [[how-to-learn-a-language]], [[language-and-thought]].
-- 🛠️ [[toolbox]] — the tools I actually use. [[obsidian]], [[quartz]], [[python]], [[git]].
-- 🚧 [[projects]] — things I'm building. [[this-online-brain]], [[substack-bot]].
+- `00` 🧠 [[00-meta|meta]] — what this thing is and how I keep it. [[digital-gardening]], the [[zettelkasten]], [[writing-good-notes]].
+- `01` 🪪 [[01-identity|identity]] — who I am. [[about]], [[values]], [[how-i-work]].
+- `02` 🚧 [[02-projects|projects]] — things I'm building. [[this-online-brain]], [[substack-bot]].
+- `03` 💡 [[03-intellectual|intellectual]] — ideas, tools, learning. [[ai]], [[learning]], [[toolbox]].
+- `04` 🌐 [[04-network|network]] — the people around me.
+- `05` 🎓 [[05-academics|academics]] — the [[ib-diploma|IB]] and every subject. [[business]], [[biology]], [[psychology]], [[math]], [[english]], [[languages]], [[computer-science]].
+- `06` 📓 [[06-journal-synthesis|journal & synthesis]] — turning days into insight.
+- `07` 🤖 [[07-claude-scratchpad|claude scratchpad]] — Claude's honest, evolving model of me.
+- `08` 🧭 [[08-trajectory|trajectory]] — where I'm headed.
 
 ## How to wander
 

@@ -1,5 +1,7 @@
 ---
 title: Meta
+aliases:
+  - meta
 tags:
   - moc
   - meta

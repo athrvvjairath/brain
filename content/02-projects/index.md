@@ -1,5 +1,7 @@
 ---
 title: Projects
+aliases:
+  - projects
 tags:
   - moc
   - projects
